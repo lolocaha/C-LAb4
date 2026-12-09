@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 using System.Security.Cryptography.X509Certificates;
@@ -6,7 +6,7 @@ namespace ConsoleApp8
 {
     public class ListWork
     {
-        public static void z1(List<object> L, List<object> L1, List<object> L2)
+        public static void z1<T,T1>(List<T> L, List<T1> L1, List<T> L2)
         {
             if (L1 == null || L1.Count == 0)
             {
@@ -45,66 +45,16 @@ namespace ConsoleApp8
                 Console.WriteLine(L[k]);
             }
         }
-        public static void z2(LinkedList<int> L)
+        public static void z2<T>(LinkedList<T> L)
         {
-            LinkedListNode<int> curr = L.First;
+            LinkedListNode<T> curr = L.First;
             if (L.First == null)
             {
                 return;
             }
             while (curr.Next != null)
             {
-                if (curr.Value > curr.Next.Value)
-                {
-                    L.AddFirst(curr.Next.Value);
-                    L.Remove(curr.Next);
-                    curr = L.First;
-                }
-                else { curr = curr.Next; }
-              }
-            curr = L.First;
-            while (curr != null)
-            {
-                Console.WriteLine(curr.Value);
-                curr = curr.Next;
-            }
-
-        }  
-        public static void z2(LinkedList<string> L)
-        {
-            LinkedListNode<string> curr = L.First;
-            if (L.First == null)
-            {
-                return;
-            }
-            while (curr.Next != null)
-            {
-                if (string.Compare(curr.Value,curr.Next.Value,true) > 0)
-                {
-                    L.AddFirst(curr.Next.Value);
-                    L.Remove(curr.Next);
-                    curr = L.First;
-                }
-                else { curr = curr.Next; }
-            }
-            curr = L.First;
-            while (curr != null)
-            {
-                Console.WriteLine(curr.Value);
-                curr = curr.Next;
-            }
-
-        }
-        public static void z2(LinkedList<char> L)
-        {
-            LinkedListNode<char> curr = L.First;
-            if (L.First == null)
-            {
-                return;
-            }
-            while (curr.Next != null)
-            {
-                if (curr.Value > curr.Next.Value)
+                if (Comparer<T>.Default.Compare(curr.Value, curr.Next.Value) > 0)
                 {
                     L.AddFirst(curr.Next.Value);
                     L.Remove(curr.Next);
