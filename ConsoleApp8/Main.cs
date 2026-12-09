@@ -9,10 +9,11 @@ namespace ConsoleApp8
         {
             // z1
             Console.WriteLine("--- z1 ---");
-            List<object> L = new List<object> { 1, 2, 3, 4, 5 };
-            List<object> L1 = new List<object> { 3, 4 };
-            List<object> L2 = new List<object> { 9, 9, 9 };
-            ListWork.z1(L, L1, L2);
+            List<int> L = new List<int> { 1, 2, 3, 4, 5 };
+            List<int> L1 = new List<int> { 3, 4 };
+            List<int> L2 = new List<int> { 9, 9, 9 };
+            ListWork.z1<int,int>(L, L1, L2);
+            
 
             // z2
             Console.WriteLine("--- z2 ---");
