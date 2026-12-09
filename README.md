@@ -16,7 +16,10 @@
 Тестирование.
 
 
-Входные данные:<img width="333" height="54" alt="изображение" src="https://github.com/user-attachments/assets/74876941-1c43-43d8-883a-6ea1f1cb3163" />
+Входные данные: 
+
+<img width="334" height="87" alt="изображение" src="https://github.com/user-attachments/assets/35757e9b-3156-42f5-a9f2-f0ca07bf0237" />
+
 
 Вывод:<img width="156" height="141" alt="изображение" src="https://github.com/user-attachments/assets/964fa1a8-a583-44c9-bfcd-db44dca6c0c4" />
 
